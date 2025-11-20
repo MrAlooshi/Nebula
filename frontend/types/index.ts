@@ -44,17 +44,12 @@ export interface FileAttachment {
 export interface Task {
   id: number;
   title: string;
-  description?: string;
+  notes?: string;
+  priority?: string;
+  due_date?: string;
+  project_id: number;
   is_today: boolean;
-  status: string;
-  project_id?: number;
-  created_at: string;
-  updated_at?: string;
-  subtasks?: SubTask[];
-  bookmarks?: Bookmark[];
-  checklist_items?: ChecklistItem[];
-  tags?: Tag[];
-  file_attachments?: FileAttachment[];
+  status?: string;
 }
 
 export interface Project {
